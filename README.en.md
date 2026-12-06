@@ -4,10 +4,10 @@
   <a href="https://github.com/taisukey/skill-hub/blob/main/LICENSE"><img src="https://img.shields.io/github/license/taisukey/skill-hub" alt="License: MIT"></a>
 </p>
 <p align="center">
-  <a href="README.md">日本語</a> · <b>English</b>
+  <b>English</b> · <a href="README.md">日本語</a>
 </p>
 
-A catalog of **Agent Skills** — repositories that contain a `SKILL.md` — filtered from my GitHub Starred, plus a CLI that installs them into Muse, Hermes and DeepSeek Harness (DSH). From 135 starred repositories, 60 hold skills — 1,258 skills in total — and are classified here.
+A catalog of **Agent Skills** — repositories that contain a `SKILL.md` — filtered from my GitHub Starred, plus a CLI that installs them into Muse, Hermes and DeepSeek Harness (DSH). From 117 starred repositories, 57 hold skills — 288 skills in total — and are classified here.
 
 ## Categories
 

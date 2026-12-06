@@ -1,507 +1,583 @@
 {
  "repos": {
+  "herdrdev/herdr": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "the runtime your coding agents live on",
+   "stars": 54353,
+   "url": "https://github.com/herdrdev/herdr",
+   "skill_count": 5,
+   "branch": "master"
+  },
+  "pierrecomputer/pierre": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "pierre’s open source code",
+   "stars": 6729,
+   "url": "https://github.com/pierrecomputer/pierre",
+   "skill_count": 11,
+   "branch": "main"
+  },
+  "Moh4696/inkworks-skill": {
+   "license": "MIT",
+   "class": "dedicated",
+   "note": "",
+   "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+   "stars": 881,
+   "url": "https://github.com/Moh4696/inkworks-skill",
+   "skill_count": 1,
+   "branch": "main"
+  },
+  "ondreu/Hearth": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "Another homepage for Obsidian.",
+   "stars": 257,
+   "url": "https://github.com/ondreu/Hearth",
+   "skill_count": 1,
+   "branch": "main"
+  },
   "emdash-cms/emdash": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
    "description": "EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress",
-   "stars": 14590,
+   "stars": 14738,
    "url": "https://github.com/emdash-cms/emdash",
    "skill_count": 39,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "firecrawl/firecrawl": {
+   "license": "AGPL-3.0",
    "class": "product-internal",
    "note": "",
-   "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-   "stars": 209367,
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "stars": 217287,
    "url": "https://github.com/firecrawl/firecrawl",
    "skill_count": 5,
-   "branch": "main",
-   "license": "AGPL-3.0"
+   "branch": "main"
   },
   "microsoft/flint-chart": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
    "description": "🪄 Flint is a visualization language that lets AI agents reliably create expressive, good-looking charts from simple, human-editable chart specs.",
-   "stars": 4610,
+   "stars": 4638,
    "url": "https://github.com/microsoft/flint-chart",
    "skill_count": 11,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "NVIDIA/SkillSpector": {
+   "license": "Apache-2.0",
    "class": "dedicated",
    "note": "スキル導入前のセキュリティスキャナ（門番として採用済み、同梱 skill-inspector）",
    "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-   "stars": 27597,
+   "stars": 28887,
    "url": "https://github.com/NVIDIA/SkillSpector",
    "skill_count": 34,
-   "branch": "main",
-   "license": "Apache-2.0"
+   "branch": "main"
+  },
+  "jolpica/jolpica-f1": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "Free & Open Source Formula 1 Racing API",
+   "stars": 980,
+   "url": "https://github.com/jolpica/jolpica-f1",
+   "skill_count": 1,
+   "branch": "main"
   },
   "nicobailon/visual-explainer": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "",
    "description": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps",
-   "stars": 11269,
+   "stars": 11528,
    "url": "https://github.com/nicobailon/visual-explainer",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "vercel-labs/ui": {
+   "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
-   "stars": 7356,
+   "stars": 8651,
    "url": "https://github.com/vercel-labs/ui",
    "skill_count": 5,
-   "branch": "main",
-   "license": "Apache-2.0"
+   "branch": "main"
   },
   "meta/astryx": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
    "description": "An open source design system that's fully customizable and agent ready",
-   "stars": 32970,
+   "stars": 35080,
    "url": "https://github.com/meta/astryx",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "ghostty-org/ghostty": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
    "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-   "stars": 64439,
+   "stars": 64919,
    "url": "https://github.com/ghostty-org/ghostty",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "cloudflare/security-audit-skill": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "",
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "stars": 78130,
+   "stars": 82574,
    "url": "https://github.com/cloudflare/security-audit-skill",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "taisukey/chat-map": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "",
    "description": "Agent skill: map your chat threads (main + side chats) as a graph x historic timeline — branches, handovers, recurring deliveries",
-   "stars": 1,
+   "stars": 2,
    "url": "https://github.com/taisukey/chat-map",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "heydamir/unslop": {
+   "license": "CC-BY-4.0",
    "class": "dedicated",
    "note": "UI の AI っぽさを取るスキル（導入済み）",
    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-   "stars": 21434,
+   "stars": 26592,
    "url": "https://github.com/heydamir/unslop",
    "skill_count": 1,
-   "branch": "main",
-   "license": "CC-BY-4.0"
+   "branch": "main"
   },
   "vercel-labs/agent-desktop": {
+   "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "Computer use CLI for AI agents",
-   "stars": 26572,
+   "stars": 28234,
    "url": "https://github.com/vercel-labs/agent-desktop",
    "skill_count": 8,
-   "branch": "main",
-   "license": "Apache-2.0"
+   "branch": "main"
   },
   "wheresryan22/anatomy": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "等角分解イラスト（Hermes 導入済み）",
    "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-   "stars": 29114,
+   "stars": 30544,
    "url": "https://github.com/wheresryan22/anatomy",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "enesozturk/dimensional-drawing": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "寸法図スキル（導入済み）",
    "description": "Create Apple style dimensional drawings of UI components.",
-   "stars": 2248,
+   "stars": 2343,
    "url": "https://github.com/enesozturk/dimensional-drawing",
    "skill_count": 2,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "abiosoft/colima": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "colima 利用スキル（M1 で利用中）",
    "description": "Container runtimes on macOS (and Linux) with minimal setup",
-   "stars": 31827,
+   "stars": 31951,
    "url": "https://github.com/abiosoft/colima",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "nanaism/yomiyasu": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "日本語推敲スキル",
    "description": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
-   "stars": 3504,
+   "stars": 3666,
    "url": "https://github.com/nanaism/yomiyasu",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "mattpocock/skills": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "実務エンジニアリングのスキル集（2026-11-25 振分：grilling・wizard のみ部品取り導入、残り断捨離）",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "stars": 332508,
+   "stars": 340591,
    "url": "https://github.com/mattpocock/skills",
-   "skill_count": 39,
-   "branch": "main",
-   "license": "MIT"
+   "skill_count": 40,
+   "branch": "main"
   },
   "obra/superpowers": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "開発方法論のスキル集（2026-11-25 振分：TKY-OPS §7 と重複のため全断捨離）",
    "description": "An agentic skills framework & software development methodology that works.",
-   "stars": 326150,
+   "stars": 333387,
    "url": "https://github.com/obra/superpowers",
    "skill_count": 15,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "steipete/CodexBar": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
    "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
-   "stars": 23331,
+   "stars": 23607,
    "url": "https://github.com/steipete/CodexBar",
    "skill_count": 3,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "tangency-labs/solidcraft": {
+   "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-   "stars": 18159,
+   "stars": 20052,
    "url": "https://github.com/tangency-labs/solidcraft",
-   "skill_count": 27,
-   "branch": "main",
-   "license": "Apache-2.0"
+   "skill_count": 28,
+   "branch": "main"
   },
   "morluto/rea": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
-   "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-   "stars": 477701,
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "stars": 490607,
    "url": "https://github.com/morluto/rea",
-   "skill_count": 6,
-   "branch": "main",
-   "license": "MIT"
+   "skill_count": 8,
+   "branch": "main"
   },
   "cathrynlavery/diagram-design": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "図解デザイン",
-   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "stars": 72463,
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "stars": 79598,
    "url": "https://github.com/cathrynlavery/diagram-design",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "virgiliojr94/book-to-skill": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "書籍 PDF をスキル化",
-   "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
-   "stars": 38995,
+   "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+   "stars": 39773,
    "url": "https://github.com/virgiliojr94/book-to-skill",
    "skill_count": 1,
-   "branch": "master",
-   "license": "MIT"
+   "branch": "master"
   },
   "ayghri/i-have-adhd": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "ADHD 読み手向け出力整形（2026-11-25 振分：i-have-adhd を導入）",
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-   "stars": 62230,
+   "stars": 64695,
    "url": "https://github.com/ayghri/i-have-adhd",
    "skill_count": 2,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "firecrawl/anydoc": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "文書→Markdown 変換（2026-11-25 振分：既存 documents と重複し断捨離）",
    "description": "Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.",
-   "stars": 23700,
+   "stars": 23855,
    "url": "https://github.com/firecrawl/anydoc",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "microsoft/inshellisense": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
    "description": "IDE style command line auto complete",
-   "stars": 10785,
+   "stars": 10804,
    "url": "https://github.com/microsoft/inshellisense",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "guillaumemeyer/watermarks-remover": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "文章の AI 痕跡掃除（2026-11-25 振分：nihongo・unslop と重複し断捨離）",
    "description": "A privacy-first app that strips AI watermarks from content you own.",
-   "stars": 28428,
+   "stars": 29763,
    "url": "https://github.com/guillaumemeyer/watermarks-remover",
    "skill_count": 2,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "DietrichGebert/ponytail": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "最小変更を旨とするスキル集（2026-11-25 振分：shortcut: マーカー前提で手元のコードに合わず全断捨離）",
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "stars": 198365,
+   "stars": 205483,
    "url": "https://github.com/DietrichGebert/ponytail",
    "skill_count": 13,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "earthtojake/text-to-cad": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "text-to-CAD プラットフォームのスキル群（2026-11-25 振分：cad サーバ前提のためスキル単体では入れない。プラットフォーム採用は別件判断）",
    "description": "Design physical products with AI",
-   "stars": 27408,
+   "stars": 28180,
    "url": "https://github.com/earthtojake/text-to-cad",
    "skill_count": 8,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "google-labs-code/design.md": {
+   "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
-   "stars": 29101,
+   "stars": 29568,
    "url": "https://github.com/google-labs-code/design.md",
    "skill_count": 4,
-   "branch": "main",
-   "license": "Apache-2.0"
+   "branch": "main"
+  },
+  "Graphify-Labs/graphify": {
+   "license": "Apache-2.0",
+   "class": "dedicated",
+   "note": "",
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+   "stars": 157461,
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "skill_count": 1,
+   "branch": "v8"
   },
   "xykong/flux-markdown": {
+   "license": "GPL-3.0",
    "class": "product-internal",
    "note": "",
    "description": "Markdown Preview Enhanced for macOS QuickLook",
-   "stars": 1361,
+   "stars": 1380,
    "url": "https://github.com/xykong/flux-markdown",
    "skill_count": 2,
-   "branch": "master",
-   "license": "GPL-3.0"
+   "branch": "master"
   },
   "NousResearch/hermes-agent": {
+   "license": "MIT",
    "class": "agent-bundled",
    "note": "Hermes 本体のスキルライブラリ（optional-skills が追加プール）",
    "description": "The agent that grows with you",
-   "stars": 265987,
+   "stars": 268576,
    "url": "https://github.com/NousResearch/hermes-agent",
-   "skill_count": 186,
-   "branch": "main",
-   "license": "MIT"
+   "skill_count": 185,
+   "branch": "main"
   },
   "srbhr/Resume-Matcher": {
+   "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
-   "stars": 29412,
+   "stars": 29516,
    "url": "https://github.com/srbhr/Resume-Matcher",
    "skill_count": 1,
-   "branch": "main",
-   "license": "Apache-2.0"
+   "branch": "main"
   },
   "BerriAI/litellm": {
+   "license": "NOASSERTION",
    "class": "product-internal",
    "note": "",
    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-   "stars": 63867,
+   "stars": 64562,
    "url": "https://github.com/BerriAI/litellm",
    "skill_count": 10,
-   "branch": "main",
-   "license": "NOASSERTION"
+   "branch": "main"
   },
   "obsidianmd/obsidian-skills": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "",
    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-   "stars": 53708,
+   "stars": 56484,
    "url": "https://github.com/obsidianmd/obsidian-skills",
    "skill_count": 7,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "mvanhorn/last30days-skill": {
+   "license": "MIT",
    "class": "dedicated",
    "note": "直近30日の話題リサーチ",
-   "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-   "stars": 74630,
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "stars": 81105,
    "url": "https://github.com/mvanhorn/last30days-skill",
    "skill_count": 1,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "vercel-labs/agent-browser": {
+   "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "Browser automation CLI for AI agents",
-   "stars": 53876,
+   "stars": 55669,
    "url": "https://github.com/vercel-labs/agent-browser",
-   "skill_count": 12,
-   "branch": "main",
-   "license": "Apache-2.0"
+   "skill_count": 13,
+   "branch": "main"
   },
   "virattt/dexter": {
+   "license": null,
    "class": "product-internal",
    "note": "",
    "description": "An autonomous agent for deep financial research",
-   "stars": 28032,
+   "stars": 28052,
    "url": "https://github.com/virattt/dexter",
    "skill_count": 3,
-   "branch": "main",
-   "license": null
+   "branch": "main"
   },
   "anomalyco/opencode": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
    "description": "The open source coding agent.",
-   "stars": 229062,
+   "stars": 231263,
    "url": "https://github.com/anomalyco/opencode",
-   "skill_count": 25,
-   "branch": "dev",
-   "license": "MIT"
+   "skill_count": 26,
+   "branch": "dev"
   },
   "tw93/Mole": {
+   "license": "GPL-3.0",
    "class": "product-internal",
    "note": "",
    "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-   "stars": 76133,
+   "stars": 77292,
    "url": "https://github.com/tw93/Mole",
-   "skill_count": 6,
-   "branch": "main",
-   "license": "GPL-3.0"
+   "skill_count": 5,
+   "branch": "main"
   },
   "n8n-io/n8n": {
+   "license": "NOASSERTION",
    "class": "product-internal",
    "note": "",
    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-   "stars": 212076,
+   "stars": 213215,
    "url": "https://github.com/n8n-io/n8n",
-   "skill_count": 46,
-   "branch": "master",
-   "license": "NOASSERTION"
+   "skill_count": 47,
+   "branch": "master"
   },
   "supabase/supabase": {
+   "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-   "stars": 115431,
+   "stars": 115897,
    "url": "https://github.com/supabase/supabase",
-   "skill_count": 25,
-   "branch": "master",
-   "license": "Apache-2.0"
+   "skill_count": 23,
+   "branch": "master"
   },
   "vercel/next.js": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
    "description": "The React Framework",
-   "stars": 143686,
+   "stars": 143966,
    "url": "https://github.com/vercel/next.js",
-   "skill_count": 30,
-   "branch": "canary",
-   "license": "MIT"
+   "skill_count": 31,
+   "branch": "canary"
   },
   "microsoft/TypeScript": {
+   "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-   "stars": 111895,
+   "stars": 112002,
    "url": "https://github.com/microsoft/TypeScript",
    "skill_count": 4,
-   "branch": "main",
-   "license": "Apache-2.0"
+   "branch": "main"
   },
   "react/react": {
+   "license": "MIT",
    "class": "product-internal",
    "note": "",
    "description": "The library for web and native user interfaces.",
-   "stars": 252895,
+   "stars": 252442,
    "url": "https://github.com/react/react",
    "skill_count": 14,
-   "branch": "main",
-   "license": "MIT"
+   "branch": "main"
   },
   "pandas-dev/pandas": {
+   "license": "BSD-3-Clause",
    "class": "product-internal",
    "note": "",
    "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
-   "stars": 50626,
+   "stars": 50767,
    "url": "https://github.com/pandas-dev/pandas",
    "skill_count": 1,
-   "branch": "main",
-   "license": "BSD-3-Clause"
+   "branch": "main"
+  },
+  "mermaid-js/mermaid": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+   "stars": 91353,
+   "url": "https://github.com/mermaid-js/mermaid",
+   "skill_count": 5,
+   "branch": "develop"
   },
   "puppeteer/puppeteer": {
+   "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "JavaScript API for Chrome and Firefox",
-   "stars": 95900,
+   "stars": 95947,
    "url": "https://github.com/puppeteer/puppeteer",
    "skill_count": 1,
-   "branch": "main",
-   "license": "Apache-2.0"
+   "branch": "main"
   },
   "ansible/ansible": {
+   "license": "GPL-3.0",
    "class": "product-internal",
    "note": "",
    "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.",
-   "stars": 71597,
+   "stars": 71789,
    "url": "https://github.com/ansible/ansible",
    "skill_count": 4,
-   "branch": "devel",
-   "license": "GPL-3.0"
+   "branch": "devel"
   },
   "grafana/grafana": {
+   "license": "AGPL-3.0",
    "class": "product-internal",
    "note": "",
    "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-   "stars": 78143,
+   "stars": 78468,
    "url": "https://github.com/grafana/grafana",
-   "skill_count": 3,
-   "branch": "main",
-   "license": "AGPL-3.0"
+   "skill_count": 4,
+   "branch": "main"
   },
   "nodejs/node": {
+   "license": "NOASSERTION",
    "class": "product-internal",
    "note": "",
    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-   "stars": 123966,
+   "stars": 123596,
    "url": "https://github.com/nodejs/node",
    "skill_count": 33,
-   "branch": "main",
-   "license": "NOASSERTION"
+   "branch": "main"
   }
  },
  "skills": [
+  {
+   "repo": "Moh4696/inkworks-skill",
+   "path": "skills/inkworks",
+   "name": "inkworks",
+   "description": "Builds interactive 3D \"how it works\" explainer pages for any machine or mechanism (engines, pumps, locks, gearboxes, turbines, printers, hearts) in the Inkworks look, a white engineering drawing with ink-outlined three.js parts, numbered balloon labels and a cycle you can slow down, step, scrub and orbit. Two layouts, a full drafting sheet with instruments and a cycle chart, or a clean figure card with the model alone. You write one mechanism file of geometry, kinematics and words, the kit does the rest. Also records a frame-exact 60 fps walkthrough clip with a visible cursor and can add a code-synthesised sound track. Use for \"3D explainer of how X works\", \"interactive simulation of an engine\", \"animated cutaway\", \"inkworks\", \"drafting sheet\", \"blueprint style 3D page\", \"explain this mechanism in 3D\", or a clip of one for X or YouTube."
+  },
   {
    "repo": "NVIDIA/SkillSpector",
    "path": "skills/skill-inspector",
@@ -702,6 +778,12 @@
   },
   {
    "repo": "mattpocock/skills",
+   "path": "skills/in-progress/perfect-docs",
+   "name": "perfect-docs",
+   "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code."
+  },
+  {
+   "repo": "mattpocock/skills",
    "path": "skills/in-progress/setup-ts-deep-modules",
    "name": "setup-ts-deep-modules",
    "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked."
@@ -890,7 +972,7 @@
    "repo": "cathrynlavery/diagram-design",
    "path": "skills/diagram-design",
    "name": "diagram-design",
-   "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, or schedule network diagrams as HTML/SVG/PNG, with .drawio, Mermaid, .excalidraw, and PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding guidance."
+   "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with .drawio, Mermaid, .excalidraw, and PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding guidance."
   },
   {
    "repo": "virgiliojr94/book-to-skill",
@@ -1053,6 +1135,12 @@
    "path": "skills/sendcutsend",
    "name": "sendcutsend",
    "description": "Checks DXF and STEP files against SendCutSend.com's ordering guide, catalog and specs before an order. Use when the person names SendCutSend or is preparing an order there, to say whether a file will upload, whether the chosen material, thickness and services are offered, and what laser cutting, CNC routing, bending, tapping, hardware or finishing require. Not for designing the part or its flat pattern, which the cad skill does."
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "path": "skills/graphify",
+   "name": "graphify",
+   "description": "Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools."
   },
   {
    "repo": "NousResearch/hermes-agent",
@@ -1902,12 +1990,6 @@
   },
   {
    "repo": "NousResearch/hermes-agent",
-   "path": "plugins/google_meet",
-   "name": "google_meet",
-   "description": "Join a Google Meet call, transcribe live captions, optionally speak in realtime, and do the followup work afterwards. Use when the user asks the agent to sit in on a meeting, take notes, summarize, respond in-call, or action items from it."
-  },
-  {
-   "repo": "NousResearch/hermes-agent",
    "path": "skills/apple/apple-notes",
    "name": "apple-notes",
    "description": "Manage Apple Notes via memo CLI: create, search, edit."
@@ -2216,7 +2298,7 @@
    "repo": "mvanhorn/last30days-skill",
    "path": "skills/last30days",
    "name": "last30days",
-   "description": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources."
+   "description": "Research the last 30 days; doctor diagnoses broken sources."
   }
  ]
 }

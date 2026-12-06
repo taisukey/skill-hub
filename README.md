@@ -5,12 +5,12 @@
 </p>
 
 <p align="center">
-  <b>日本語</b> · <a href="README.en.md">English</a>
+  <a href="README.en.md">English</a> · <b>日本語</b>
 </p>
 
 GitHub Starred から **Agent Skills（SKILL.md を含むリポジトリ）だけ** を抽出した
 カタログと、それを Muse / Hermes / DeepSeek Harness (DSH) の各エージェントへ
-配布するための CLI。スター 135 件 → SKILL.md 保有 60 リポジトリ / 1,258 スキルを分類済み。
+配布するための CLI。スター 117 件 → SKILL.md 保有 57 リポジトリ / 288 スキルを分類済み。
 
 ## 分類
 
