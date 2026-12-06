@@ -32,12 +32,12 @@ bin/skillhub remove <skill-name>
 
 導入先（マシン上で自動判定）: Muse = `~/workspace/custom-skills`（VM）/ `~/.claude/skills`（Mac）、
 Hermes = `~/.hermes/skills/starred/`、DSH = `~/.dsh/skills/`。
-導入元のリポジトリは `cache/` に shallow clone され、状態は `installed.json` に記録される（どちらも git 管理外）。
+導入元のリポジトリは `cache/` に shallow clone され、状態は `installed.json` に記録されます（どちらも git 管理外）。
 
 ## エージェント向けメタスキル
 
 `meta/skillhub/SKILL.md` を各エージェントのスキルフォルダに入れると、
-エージェント自身がカタログ検索と導入を行えるようになる。
+エージェント自身がカタログ検索と導入を行えるようになります。
 
 ## カタログの再生成
 
