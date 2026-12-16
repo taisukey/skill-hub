@@ -1,3 +1,7 @@
 cache/
 installed.json
 __pycache__/
+.env
+.env.*
+.claude/
+.cursor/
