@@ -1,5 +1,7 @@
 # skill-hub
 
+<img src="assets/icon.png" alt="skill-hub icon" width="88">
+
 <p align="center">
   <a href="https://github.com/taisukey/skill-hub/blob/main/LICENSE"><img src="https://img.shields.io/github/license/taisukey/skill-hub" alt="License: MIT"></a>
 </p>
