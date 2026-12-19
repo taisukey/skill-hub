@@ -114,5 +114,13 @@
  "NVIDIA/SkillSpector": [
   "dedicated",
   "スキル導入前のセキュリティスキャナ（門番として採用済み、同梱 skill-inspector）"
+ ],
+ "sorrycc/skills": [
+  "dedicated",
+  "個人スキル集（2026-12-19 振分：eval-skill のみ試行導入、ambition は断捨離、残りは観測）"
+ ],
+ "backnotprop/pstack": [
+  "dedicated",
+  "poteto のスキル集（2026-12-19 振分：sharpen は4問の型だけ採用し本体は入れない）"
  ]
 }

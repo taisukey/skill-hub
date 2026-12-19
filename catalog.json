@@ -1,11 +1,271 @@
 {
  "repos": {
+  "backnotprop/pstack": {
+   "license": "MIT",
+   "class": "dedicated",
+   "note": "poteto のスキル集（2026-12-19 振分：sharpen は4問の型だけ採用し本体は入れない）",
+   "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
+   "stars": 8382,
+   "url": "https://github.com/backnotprop/pstack",
+   "skill_count": 63,
+   "branch": "main"
+  },
+  "sorrycc/skills": {
+   "license": "MIT",
+   "class": "dedicated",
+   "note": "個人スキル集（2026-12-19 振分：eval-skill のみ試行導入、ambition は断捨離、残りは観測）",
+   "description": "",
+   "stars": 175,
+   "url": "https://github.com/sorrycc/skills",
+   "skill_count": 11,
+   "branch": "master"
+  },
+  "anomalyco/opentui": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "OpenTUI is a library to build terminal user interfaces (TUI)",
+   "stars": 14167,
+   "url": "https://github.com/anomalyco/opentui",
+   "skill_count": 1,
+   "branch": "main"
+  },
+  "garrytan/gstack": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+   "stars": 144947,
+   "url": "https://github.com/garrytan/gstack",
+   "skill_count": 82,
+   "branch": "main"
+  },
+  "flohoeller/affectui": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, install with shadcn or via MCP. Free and open source.",
+   "stars": 1864,
+   "url": "https://github.com/flohoeller/affectui",
+   "skill_count": 1,
+   "branch": "main"
+  },
+  "vercel-labs/skills": {
+   "license": "MIT",
+   "class": "dedicated",
+   "note": "",
+   "description": "The open agent skills tool - npx skills",
+   "stars": 44252,
+   "url": "https://github.com/vercel-labs/skills",
+   "skill_count": 5,
+   "branch": "main"
+  },
+  "anomalyco/hex": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "Local voice dictation for mac, windows and linux",
+   "stars": 11157,
+   "url": "https://github.com/anomalyco/hex",
+   "skill_count": 3,
+   "branch": "dev"
+  },
+  "openstatusHQ/openstatus": {
+   "license": "AGPL-3.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "Open-source status page, incident response and uptime monitoring",
+   "stars": 9323,
+   "url": "https://github.com/openstatusHQ/openstatus",
+   "skill_count": 7,
+   "branch": "main"
+  },
+  "zed-industries/gpui": {
+   "license": "NOASSERTION",
+   "class": "product-internal",
+   "note": "",
+   "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "stars": 7908,
+   "url": "https://github.com/zed-industries/gpui",
+   "skill_count": 5,
+   "branch": "main"
+  },
+  "vercel-labs/agent-skills": {
+   "license": null,
+   "class": "dedicated",
+   "note": "",
+   "description": "Vercel's official collection of agent skills",
+   "stars": 36112,
+   "url": "https://github.com/vercel-labs/agent-skills",
+   "skill_count": 9,
+   "branch": "main"
+  },
+  "vercel-labs/json-render": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "The Generative UI framework",
+   "stars": 20156,
+   "url": "https://github.com/vercel-labs/json-render",
+   "skill_count": 34,
+   "branch": "main"
+  },
+  "s1dashu/quiet-md": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+   "stars": 4333,
+   "url": "https://github.com/s1dashu/quiet-md",
+   "skill_count": 1,
+   "branch": "main"
+  },
+  "stablyai/orca": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "stars": 195811,
+   "url": "https://github.com/stablyai/orca",
+   "skill_count": 12,
+   "branch": "main"
+  },
+  "rokartur/rscode": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "Visual Studio Code, rebuilt in Rust",
+   "stars": 13651,
+   "url": "https://github.com/rokartur/rscode",
+   "skill_count": 6,
+   "branch": "main"
+  },
+  "e2e-inc/e2e": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
+   "stars": 15225,
+   "url": "https://github.com/e2e-inc/e2e",
+   "skill_count": 15,
+   "branch": "main"
+  },
+  "h4ckf0r0day/obscura": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "The headless browser for AI agents and web scraping",
+   "stars": 41937,
+   "url": "https://github.com/h4ckf0r0day/obscura",
+   "skill_count": 1,
+   "branch": "main"
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "license": "BSD-3-Clause",
+   "class": "product-internal",
+   "note": "",
+   "description": "Chrome DevTools for coding agents",
+   "stars": 63952,
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "skill_count": 8,
+   "branch": "main"
+  },
+  "meta/muse-gadget-sdk": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "Open source SDK to build Muse gadgets",
+   "stars": 3327,
+   "url": "https://github.com/meta/muse-gadget-sdk",
+   "skill_count": 67,
+   "branch": "main"
+  },
+  "indexable-inc/blaze": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "Incremental rust builds up to 92x faster than cargo/rustc. Backed by Y Combinator (F26).",
+   "stars": 3397,
+   "url": "https://github.com/indexable-inc/blaze",
+   "skill_count": 18,
+   "branch": "main"
+  },
+  "0xff-ai/ael": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "An open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning, bound to source code.",
+   "stars": 536,
+   "url": "https://github.com/0xff-ai/ael",
+   "skill_count": 5,
+   "branch": "main"
+  },
+  "leanprover/lean4": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "Lean 4 programming language and theorem prover",
+   "stars": 11070,
+   "url": "https://github.com/leanprover/lean4",
+   "skill_count": 7,
+   "branch": "master"
+  },
+  "google/langextract": {
+   "license": "Apache-2.0",
+   "class": "product-internal",
+   "note": "",
+   "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+   "stars": 39739,
+   "url": "https://github.com/google/langextract",
+   "skill_count": 1,
+   "branch": "main"
+  },
+  "keplergl/kepler.gl": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
+   "stars": 12156,
+   "url": "https://github.com/keplergl/kepler.gl",
+   "skill_count": 6,
+   "branch": "master"
+  },
+  "xtermjs/xterm.js": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "A terminal for the web",
+   "stars": 21445,
+   "url": "https://github.com/xtermjs/xterm.js",
+   "skill_count": 2,
+   "branch": "master"
+  },
+  "taisukey/holon": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "keifu-family tree explorer: any part becomes the whole — one file, 13.7 KB gzipped, BOM rows, CSV and the keifu grammar in. Zero dependencies.",
+   "stars": 2,
+   "url": "https://github.com/taisukey/holon",
+   "skill_count": 1,
+   "branch": "main"
+  },
+  "taisukey/ohgi": {
+   "license": "MIT",
+   "class": "product-internal",
+   "note": "",
+   "description": "A sunburst & icicle viewer for the composition of a tree — one file, 22.4 KB gzipped incl. the Excel reader, runs on browsers back to a 2012 iPad. Zero dependencies. Pass it a tree, it opens as a fan.",
+   "stars": 2,
+   "url": "https://github.com/taisukey/ohgi",
+   "skill_count": 1,
+   "branch": "main"
+  },
   "herdrdev/herdr": {
    "license": "Apache-2.0",
    "class": "product-internal",
    "note": "",
    "description": "the runtime your coding agents live on",
-   "stars": 54353,
+   "stars": 55902,
    "url": "https://github.com/herdrdev/herdr",
    "skill_count": 5,
    "branch": "master"
@@ -15,7 +275,7 @@
    "class": "product-internal",
    "note": "",
    "description": "pierre’s open source code",
-   "stars": 6729,
+   "stars": 6774,
    "url": "https://github.com/pierrecomputer/pierre",
    "skill_count": 11,
    "branch": "main"
@@ -25,18 +285,18 @@
    "class": "dedicated",
    "note": "",
    "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "stars": 881,
+   "stars": 1092,
    "url": "https://github.com/Moh4696/inkworks-skill",
    "skill_count": 1,
    "branch": "main"
   },
-  "ondreu/Hearth": {
+  "taisukey/keifu": {
    "license": "MIT",
    "class": "product-internal",
    "note": "",
-   "description": "Another homepage for Obsidian.",
-   "stars": 257,
-   "url": "https://github.com/ondreu/Hearth",
+   "description": "A genealogy viewer for multi-parent graphs — parts, revisions, who came from whom. One JavaScript file, 28.6 KiB gzipped, verified on an iPad 3 (iOS 9). Zero dependencies.",
+   "stars": 2,
+   "url": "https://github.com/taisukey/keifu",
    "skill_count": 1,
    "branch": "main"
   },
@@ -45,9 +305,9 @@
    "class": "product-internal",
    "note": "",
    "description": "EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress",
-   "stars": 14738,
+   "stars": 14877,
    "url": "https://github.com/emdash-cms/emdash",
-   "skill_count": 39,
+   "skill_count": 40,
    "branch": "main"
   },
   "firecrawl/firecrawl": {
@@ -55,7 +315,7 @@
    "class": "product-internal",
    "note": "",
    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "stars": 217287,
+   "stars": 221876,
    "url": "https://github.com/firecrawl/firecrawl",
    "skill_count": 5,
    "branch": "main"
@@ -65,7 +325,7 @@
    "class": "product-internal",
    "note": "",
    "description": "🪄 Flint is a visualization language that lets AI agents reliably create expressive, good-looking charts from simple, human-editable chart specs.",
-   "stars": 4638,
+   "stars": 4649,
    "url": "https://github.com/microsoft/flint-chart",
    "skill_count": 11,
    "branch": "main"
@@ -75,7 +335,7 @@
    "class": "dedicated",
    "note": "スキル導入前のセキュリティスキャナ（門番として採用済み、同梱 skill-inspector）",
    "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-   "stars": 28887,
+   "stars": 30038,
    "url": "https://github.com/NVIDIA/SkillSpector",
    "skill_count": 34,
    "branch": "main"
@@ -85,7 +345,7 @@
    "class": "product-internal",
    "note": "",
    "description": "Free & Open Source Formula 1 Racing API",
-   "stars": 980,
+   "stars": 990,
    "url": "https://github.com/jolpica/jolpica-f1",
    "skill_count": 1,
    "branch": "main"
@@ -95,7 +355,7 @@
    "class": "dedicated",
    "note": "",
    "description": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps",
-   "stars": 11528,
+   "stars": 11834,
    "url": "https://github.com/nicobailon/visual-explainer",
    "skill_count": 1,
    "branch": "main"
@@ -105,7 +365,7 @@
    "class": "product-internal",
    "note": "",
    "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
-   "stars": 8651,
+   "stars": 9147,
    "url": "https://github.com/vercel-labs/ui",
    "skill_count": 5,
    "branch": "main"
@@ -115,7 +375,7 @@
    "class": "product-internal",
    "note": "",
    "description": "An open source design system that's fully customizable and agent ready",
-   "stars": 35080,
+   "stars": 36705,
    "url": "https://github.com/meta/astryx",
    "skill_count": 1,
    "branch": "main"
@@ -125,7 +385,7 @@
    "class": "product-internal",
    "note": "",
    "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-   "stars": 64919,
+   "stars": 65299,
    "url": "https://github.com/ghostty-org/ghostty",
    "skill_count": 1,
    "branch": "main"
@@ -135,19 +395,19 @@
    "class": "dedicated",
    "note": "",
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "stars": 82574,
+   "stars": 88919,
    "url": "https://github.com/cloudflare/security-audit-skill",
-   "skill_count": 1,
+   "skill_count": 2,
    "branch": "main"
   },
-  "taisukey/chat-map": {
+  "taisukey/chatmap": {
    "license": "MIT",
    "class": "dedicated",
    "note": "",
    "description": "Agent skill: map your chat threads (main + side chats) as a graph x historic timeline — branches, handovers, recurring deliveries",
    "stars": 2,
-   "url": "https://github.com/taisukey/chat-map",
-   "skill_count": 1,
+   "url": "https://github.com/taisukey/chatmap",
+   "skill_count": 2,
    "branch": "main"
   },
   "heydamir/unslop": {
@@ -155,7 +415,7 @@
    "class": "dedicated",
    "note": "UI の AI っぽさを取るスキル（導入済み）",
    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-   "stars": 26592,
+   "stars": 31779,
    "url": "https://github.com/heydamir/unslop",
    "skill_count": 1,
    "branch": "main"
@@ -165,9 +425,9 @@
    "class": "product-internal",
    "note": "",
    "description": "Computer use CLI for AI agents",
-   "stars": 28234,
+   "stars": 29279,
    "url": "https://github.com/vercel-labs/agent-desktop",
-   "skill_count": 8,
+   "skill_count": 7,
    "branch": "main"
   },
   "wheresryan22/anatomy": {
@@ -175,7 +435,7 @@
    "class": "dedicated",
    "note": "等角分解イラスト（Hermes 導入済み）",
    "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-   "stars": 30544,
+   "stars": 31880,
    "url": "https://github.com/wheresryan22/anatomy",
    "skill_count": 1,
    "branch": "main"
@@ -185,7 +445,7 @@
    "class": "dedicated",
    "note": "寸法図スキル（導入済み）",
    "description": "Create Apple style dimensional drawings of UI components.",
-   "stars": 2343,
+   "stars": 2430,
    "url": "https://github.com/enesozturk/dimensional-drawing",
    "skill_count": 2,
    "branch": "main"
@@ -195,7 +455,7 @@
    "class": "dedicated",
    "note": "colima 利用スキル（M1 で利用中）",
    "description": "Container runtimes on macOS (and Linux) with minimal setup",
-   "stars": 31951,
+   "stars": 32105,
    "url": "https://github.com/abiosoft/colima",
    "skill_count": 1,
    "branch": "main"
@@ -205,7 +465,7 @@
    "class": "dedicated",
    "note": "日本語推敲スキル",
    "description": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
-   "stars": 3666,
+   "stars": 3830,
    "url": "https://github.com/nanaism/yomiyasu",
    "skill_count": 1,
    "branch": "main"
@@ -215,9 +475,9 @@
    "class": "dedicated",
    "note": "実務エンジニアリングのスキル集（2026-11-25 振分：grilling・wizard のみ部品取り導入、残り断捨離）",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "stars": 340591,
+   "stars": 352655,
    "url": "https://github.com/mattpocock/skills",
-   "skill_count": 40,
+   "skill_count": 39,
    "branch": "main"
   },
   "obra/superpowers": {
@@ -225,7 +485,7 @@
    "class": "dedicated",
    "note": "開発方法論のスキル集（2026-11-25 振分：TKY-OPS §7 と重複のため全断捨離）",
    "description": "An agentic skills framework & software development methodology that works.",
-   "stars": 333387,
+   "stars": 340714,
    "url": "https://github.com/obra/superpowers",
    "skill_count": 15,
    "branch": "main"
@@ -235,7 +495,7 @@
    "class": "product-internal",
    "note": "",
    "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
-   "stars": 23607,
+   "stars": 23830,
    "url": "https://github.com/steipete/CodexBar",
    "skill_count": 3,
    "branch": "main"
@@ -245,7 +505,7 @@
    "class": "product-internal",
    "note": "",
    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-   "stars": 20052,
+   "stars": 22218,
    "url": "https://github.com/tangency-labs/solidcraft",
    "skill_count": 28,
    "branch": "main"
@@ -255,7 +515,7 @@
    "class": "product-internal",
    "note": "",
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 490607,
+   "stars": 504468,
    "url": "https://github.com/morluto/rea",
    "skill_count": 8,
    "branch": "main"
@@ -265,7 +525,7 @@
    "class": "dedicated",
    "note": "図解デザイン",
    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "stars": 79598,
+   "stars": 82951,
    "url": "https://github.com/cathrynlavery/diagram-design",
    "skill_count": 1,
    "branch": "main"
@@ -275,9 +535,9 @@
    "class": "dedicated",
    "note": "書籍 PDF をスキル化",
    "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
-   "stars": 39773,
+   "stars": 40582,
    "url": "https://github.com/virgiliojr94/book-to-skill",
-   "skill_count": 1,
+   "skill_count": 2,
    "branch": "master"
   },
   "ayghri/i-have-adhd": {
@@ -285,7 +545,7 @@
    "class": "dedicated",
    "note": "ADHD 読み手向け出力整形（2026-11-25 振分：i-have-adhd を導入）",
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-   "stars": 64695,
+   "stars": 67094,
    "url": "https://github.com/ayghri/i-have-adhd",
    "skill_count": 2,
    "branch": "main"
@@ -295,7 +555,7 @@
    "class": "dedicated",
    "note": "文書→Markdown 変換（2026-11-25 振分：既存 documents と重複し断捨離）",
    "description": "Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.",
-   "stars": 23855,
+   "stars": 24045,
    "url": "https://github.com/firecrawl/anydoc",
    "skill_count": 1,
    "branch": "main"
@@ -305,9 +565,9 @@
    "class": "product-internal",
    "note": "",
    "description": "IDE style command line auto complete",
-   "stars": 10804,
+   "stars": 10819,
    "url": "https://github.com/microsoft/inshellisense",
-   "skill_count": 1,
+   "skill_count": 2,
    "branch": "main"
   },
   "guillaumemeyer/watermarks-remover": {
@@ -315,7 +575,7 @@
    "class": "dedicated",
    "note": "文章の AI 痕跡掃除（2026-11-25 振分：nihongo・unslop と重複し断捨離）",
    "description": "A privacy-first app that strips AI watermarks from content you own.",
-   "stars": 29763,
+   "stars": 30823,
    "url": "https://github.com/guillaumemeyer/watermarks-remover",
    "skill_count": 2,
    "branch": "main"
@@ -325,9 +585,9 @@
    "class": "dedicated",
    "note": "最小変更を旨とするスキル集（2026-11-25 振分：shortcut: マーカー前提で手元のコードに合わず全断捨離）",
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "stars": 205483,
+   "stars": 216351,
    "url": "https://github.com/DietrichGebert/ponytail",
-   "skill_count": 13,
+   "skill_count": 15,
    "branch": "main"
   },
   "earthtojake/text-to-cad": {
@@ -335,9 +595,9 @@
    "class": "dedicated",
    "note": "text-to-CAD プラットフォームのスキル群（2026-11-25 振分：cad サーバ前提のためスキル単体では入れない。プラットフォーム採用は別件判断）",
    "description": "Design physical products with AI",
-   "stars": 28180,
+   "stars": 29062,
    "url": "https://github.com/earthtojake/text-to-cad",
-   "skill_count": 8,
+   "skill_count": 9,
    "branch": "main"
   },
   "google-labs-code/design.md": {
@@ -345,7 +605,7 @@
    "class": "product-internal",
    "note": "",
    "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
-   "stars": 29568,
+   "stars": 30097,
    "url": "https://github.com/google-labs-code/design.md",
    "skill_count": 4,
    "branch": "main"
@@ -355,7 +615,7 @@
    "class": "dedicated",
    "note": "",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "stars": 157461,
+   "stars": 162639,
    "url": "https://github.com/Graphify-Labs/graphify",
    "skill_count": 1,
    "branch": "v8"
@@ -365,17 +625,17 @@
    "class": "product-internal",
    "note": "",
    "description": "Markdown Preview Enhanced for macOS QuickLook",
-   "stars": 1380,
+   "stars": 1396,
    "url": "https://github.com/xykong/flux-markdown",
    "skill_count": 2,
    "branch": "master"
   },
   "NousResearch/hermes-agent": {
-   "license": "MIT",
+   "license": "NOASSERTION",
    "class": "agent-bundled",
    "note": "Hermes 本体のスキルライブラリ（optional-skills が追加プール）",
    "description": "The agent that grows with you",
-   "stars": 268576,
+   "stars": 274431,
    "url": "https://github.com/NousResearch/hermes-agent",
    "skill_count": 185,
    "branch": "main"
@@ -385,7 +645,7 @@
    "class": "product-internal",
    "note": "",
    "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
-   "stars": 29516,
+   "stars": 29639,
    "url": "https://github.com/srbhr/Resume-Matcher",
    "skill_count": 1,
    "branch": "main"
@@ -395,7 +655,7 @@
    "class": "product-internal",
    "note": "",
    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-   "stars": 64562,
+   "stars": 65317,
    "url": "https://github.com/BerriAI/litellm",
    "skill_count": 10,
    "branch": "main"
@@ -405,7 +665,7 @@
    "class": "dedicated",
    "note": "",
    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-   "stars": 56484,
+   "stars": 59302,
    "url": "https://github.com/obsidianmd/obsidian-skills",
    "skill_count": 7,
    "branch": "main"
@@ -415,7 +675,7 @@
    "class": "dedicated",
    "note": "直近30日の話題リサーチ",
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-   "stars": 81105,
+   "stars": 85801,
    "url": "https://github.com/mvanhorn/last30days-skill",
    "skill_count": 1,
    "branch": "main"
@@ -425,19 +685,9 @@
    "class": "product-internal",
    "note": "",
    "description": "Browser automation CLI for AI agents",
-   "stars": 55669,
+   "stars": 56527,
    "url": "https://github.com/vercel-labs/agent-browser",
    "skill_count": 13,
-   "branch": "main"
-  },
-  "virattt/dexter": {
-   "license": null,
-   "class": "product-internal",
-   "note": "",
-   "description": "An autonomous agent for deep financial research",
-   "stars": 28052,
-   "url": "https://github.com/virattt/dexter",
-   "skill_count": 3,
    "branch": "main"
   },
   "anomalyco/opencode": {
@@ -445,9 +695,9 @@
    "class": "product-internal",
    "note": "",
    "description": "The open source coding agent.",
-   "stars": 231263,
+   "stars": 234410,
    "url": "https://github.com/anomalyco/opencode",
-   "skill_count": 26,
+   "skill_count": 25,
    "branch": "dev"
   },
   "tw93/Mole": {
@@ -455,7 +705,7 @@
    "class": "product-internal",
    "note": "",
    "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-   "stars": 77292,
+   "stars": 78462,
    "url": "https://github.com/tw93/Mole",
    "skill_count": 5,
    "branch": "main"
@@ -465,7 +715,7 @@
    "class": "product-internal",
    "note": "",
    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-   "stars": 213215,
+   "stars": 214654,
    "url": "https://github.com/n8n-io/n8n",
    "skill_count": 47,
    "branch": "master"
@@ -475,9 +725,9 @@
    "class": "product-internal",
    "note": "",
    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-   "stars": 115897,
+   "stars": 116177,
    "url": "https://github.com/supabase/supabase",
-   "skill_count": 23,
+   "skill_count": 24,
    "branch": "master"
   },
   "vercel/next.js": {
@@ -485,9 +735,9 @@
    "class": "product-internal",
    "note": "",
    "description": "The React Framework",
-   "stars": 143966,
+   "stars": 144064,
    "url": "https://github.com/vercel/next.js",
-   "skill_count": 31,
+   "skill_count": 32,
    "branch": "canary"
   },
   "microsoft/TypeScript": {
@@ -495,7 +745,7 @@
    "class": "product-internal",
    "note": "",
    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-   "stars": 112002,
+   "stars": 112090,
    "url": "https://github.com/microsoft/TypeScript",
    "skill_count": 4,
    "branch": "main"
@@ -505,7 +755,7 @@
    "class": "product-internal",
    "note": "",
    "description": "The library for web and native user interfaces.",
-   "stars": 252442,
+   "stars": 251515,
    "url": "https://github.com/react/react",
    "skill_count": 14,
    "branch": "main"
@@ -515,7 +765,7 @@
    "class": "product-internal",
    "note": "",
    "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
-   "stars": 50767,
+   "stars": 50829,
    "url": "https://github.com/pandas-dev/pandas",
    "skill_count": 1,
    "branch": "main"
@@ -525,9 +775,9 @@
    "class": "product-internal",
    "note": "",
    "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
-   "stars": 91353,
+   "stars": 91591,
    "url": "https://github.com/mermaid-js/mermaid",
-   "skill_count": 5,
+   "skill_count": 6,
    "branch": "develop"
   },
   "puppeteer/puppeteer": {
@@ -535,7 +785,7 @@
    "class": "product-internal",
    "note": "",
    "description": "JavaScript API for Chrome and Firefox",
-   "stars": 95947,
+   "stars": 95973,
    "url": "https://github.com/puppeteer/puppeteer",
    "skill_count": 1,
    "branch": "main"
@@ -545,7 +795,7 @@
    "class": "product-internal",
    "note": "",
    "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.",
-   "stars": 71789,
+   "stars": 71834,
    "url": "https://github.com/ansible/ansible",
    "skill_count": 4,
    "branch": "devel"
@@ -555,7 +805,7 @@
    "class": "product-internal",
    "note": "",
    "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-   "stars": 78468,
+   "stars": 78617,
    "url": "https://github.com/grafana/grafana",
    "skill_count": 4,
    "branch": "main"
@@ -565,13 +815,541 @@
    "class": "product-internal",
    "note": "",
    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-   "stars": 123596,
+   "stars": 122612,
    "url": "https://github.com/nodejs/node",
-   "skill_count": 33,
+   "skill_count": 39,
    "branch": "main"
   }
  },
  "skills": [
+  {
+   "repo": "backnotprop/pstack",
+   "path": "automations/benny/skills/reproduce-and-fix-issues",
+   "name": "reproduce-and-fix-issues",
+   "description": "Reproduce triaged Slack bugs through a configured app-control adapter, verify existing fixes, and open a bounded draft pull request only after before-and-after proof. Use only from the configured Benny repro automation."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "automations/benny/skills/setup-benny",
+   "name": "setup-benny",
+   "description": "Configure Benny and prepare its triage and repro automations. Use when installing Benny or changing its Slack, tracker, repository, routing, control, model, or budget settings."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "automations/benny/skills/triage-issue-reports",
+   "name": "triage-issue-reports",
+   "description": "Triage Slack issue reports with one thread-only verdict, evidence review, cause-aware routing, tracker dedupe, and fail-closed ticket creation. Use only from the configured Benny triage automation."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/architect",
+   "name": "architect",
+   "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/arena",
+   "name": "arena",
+   "description": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/automate-me",
+   "name": "automate-me",
+   "description": "Use for \\\"automate me\\\", \\\"create/update/refresh my -mode skill\\\", \\\"turn/capture my preferences or working style into a skill\\\", or wanting agents to follow how the user works. Drafts or revises a personal -mode skill via create-skill + unslop, optionally pulling fresh evidence from recent transcripts."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/benchmark-checklist",
+   "name": "benchmark-checklist",
+   "description": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/blast-radius",
+   "name": "blast-radius",
+   "description": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/bro",
+   "name": "bro",
+   "description": "Restate the last message in plain human language, with no jargon."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/correct",
+   "name": "correct",
+   "description": "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /correct."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/create-formal-verification-skill",
+   "name": "create-formal-verification-skill",
+   "description": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \\\"model-check this race\\\", \\\"prove this invariant\\\", or when concurrency, retries, state machines, parsers, or unsafe code need more than tests."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/create-verification-skill",
+   "name": "create-verification-skill",
+   "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \\\"make a control skill for this repo\\\", or when a project has no scripted way to prove UI/CLI/service behavior."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/figure-it-out",
+   "name": "figure-it-out",
+   "description": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/how",
+   "name": "how",
+   "description": "Use for \\\"how does X work\\\", code walkthroughs before changing something, and placement / ownership / layering questions (\\\"where should this live\\\", \\\"which package owns this\\\", \\\"is this the right layer\\\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/in-your-own-words",
+   "name": "in-your-own-words",
+   "description": "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/interrogate",
+   "name": "interrogate",
+   "description": "Use for \\\"interrogate\\\", \\\"adversarial review\\\", \\\"multi-model review\\\", \\\"challenge this\\\", \\\"stress test this code\\\", \\\"find blind spots\\\", or \\\"tear this apart\\\". Adversaries try to break a change or design, and only findings proven by a run survive."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/ketchup-video",
+   "name": "ketchup-video",
+   "description": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/ketchup",
+   "name": "ketchup",
+   "description": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/maintain-formal-verification-skill",
+   "name": "maintain-formal-verification-skill",
+   "description": "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code. Use for /maintain-formal-verification-skill, \\\"is the model still true to the code\\\", or after merges and refactors that touched verified code without rechecking it."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/maintain-verification-skill",
+   "name": "maintain-verification-skill",
+   "description": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \\\"audit the verify skill\\\"."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/make-bot-ui",
+   "name": "make-bot-ui",
+   "description": ">-"
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/no-comments",
+   "name": "no-comments",
+   "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/no-prose",
+   "name": "no-prose",
+   "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/poteto-help",
+   "name": "poteto-help",
+   "description": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/poteto-mode",
+   "name": "poteto-mode",
+   "description": "poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-attack-the-premise",
+   "name": "principle-attack-the-premise",
+   "description": "Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another fix that assumes it."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-boundary-discipline",
+   "name": "principle-boundary-discipline",
+   "description": "Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs); trust internal types and keep business logic in pure functions."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-build-the-lever",
+   "name": "principle-build-the-lever",
+   "description": "Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks. Build the tool that does it or proves it (codemod, script, generator, or a skill your subagents follow) instead of working by hand. The tool is the artifact a reviewer can rerun."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-encode-lessons-in-structure",
+   "name": "principle-encode-lessons-in-structure",
+   "description": "Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction. Encode the rule as a lint, metadata flag, runtime check, or script instead of more text."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-exhaust-the-design-space",
+   "name": "principle-exhaust-the-design-space",
+   "description": "Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase. Build 2-3 competing prototypes and compare side by side before committing."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-experience-first",
+   "name": "principle-experience-first",
+   "description": "Apply when product, UX, or feature-scope tradeoffs come up. Choose user delight over implementation convenience; ship fewer polished features over more rough ones."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-explain-the-number",
+   "name": "principle-explain-the-number",
+   "description": "Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-fix-root-causes",
+   "name": "principle-fix-root-causes",
+   "description": "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-foundational-thinking",
+   "name": "principle-foundational-thinking",
+   "description": "Apply before writing logic: choosing core types and data structures, sequencing scaffold-vs-feature work, asking what concurrent actors share. Get the data structures right so downstream code becomes obvious."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-guard-the-context-window",
+   "name": "principle-guard-the-context-window",
+   "description": "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning. Route bulk to subagents; keep summaries in the main thread, not raw payloads."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-laziness-protocol",
+   "name": "principle-laziness-protocol",
+   "description": "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading. Bias toward deletion and the smallest change that solves the problem."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-make-operations-idempotent",
+   "name": "principle-make-operations-idempotent",
+   "description": "Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries. Converge to the same end state regardless of partial prior runs."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-migrate-callers-then-delete-legacy-apis",
+   "name": "principle-migrate-callers-then-delete-legacy-apis",
+   "description": "Apply when introducing a new internal API while old callers still exist. Migrate callers and delete the old API in the same wave instead of preserving compatibility layers."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-minimize-reader-load",
+   "name": "principle-minimize-reader-load",
+   "description": "Apply when reviewing or shaping code that's hard to trace. Count layers between question and answer, and hidden state in the reader's head; collapse one-caller wrappers and shrink mutable scope."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-model-the-domain",
+   "name": "principle-model-the-domain",
+   "description": "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-never-block-on-the-human",
+   "name": "principle-never-block-on-the-human",
+   "description": "Apply when tempted to ask 'should I do X?' on reversible work."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-outcome-oriented-execution",
+   "name": "principle-outcome-oriented-execution",
+   "description": "Apply during planned rewrites and migrations with explicit phase boundaries. Converge on the target architecture; don't preserve smooth intermediate states with throwaway compatibility code."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-prove-it-works",
+   "name": "principle-prove-it-works",
+   "description": "Apply after completing a task, before declaring done. Verify against the real artifact (run the feature, read the actual value, inspect the diff), not a proxy, self-report, or 'it compiles."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-redesign-from-first-principles",
+   "name": "principle-redesign-from-first-principles",
+   "description": "Apply when integrating a new requirement into an existing design."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-separate-before-serializing-shared-state",
+   "name": "principle-separate-before-serializing-shared-state",
+   "description": "Apply when concurrent actors might write to the same file, branch, key, or state object. Eliminate the sharing first; serialize structurally only when one shared writer is a real invariant."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-sequence-verifiable-units",
+   "name": "principle-sequence-verifiable-units",
+   "description": "Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs. Break work into small units that each end in a verifiable state, check each before the next, and order delivery so the sequence proves itself to a reviewer."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-subtract-before-you-add",
+   "name": "principle-subtract-before-you-add",
+   "description": "Apply when sequencing an addition, refactor, or rewrite. Remove dead code, redundant validators, and stub references first, then build on the simpler base."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-test-behavior-not-implementation",
+   "name": "principle-test-behavior-not-implementation",
+   "description": "Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/principle-type-system-discipline",
+   "name": "principle-type-system-discipline",
+   "description": "Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. Make illegal states unrepresentable, brand semantic primitives, parse external data at boundaries, exhaust variants, derive from authoritative schemas."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/recall",
+   "name": "recall",
+   "description": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before starting or resuming work."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/reflect",
+   "name": "reflect",
+   "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/reframe",
+   "name": "reframe",
+   "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/setup-pstack",
+   "name": "setup-pstack",
+   "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an always-applied rule that overrides the skill defaults. Use for /setup-pstack, \"configure pstack models\", \"pstack budget\", or changing pstack's model choices."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/sharpen",
+   "name": "sharpen",
+   "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/show-me-your-work",
+   "name": "show-me-your-work",
+   "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result). Local by default; commit it when a reviewer needs the trail to trust the result. Use for /show-me-your-work, autonomous or multi-phase runs, or work a human reviews after stepping away."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/statechart",
+   "name": "statechart",
+   "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/swarm",
+   "name": "swarm",
+   "description": "Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', or parallel coverage, races, gauntlets, and exploration."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/tdd",
+   "name": "tdd",
+   "description": "Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target. Skip when the test path is unclear, expensive, integration-heavy, or not requested."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/teach",
+   "name": "teach",
+   "description": "Explain a body of work plainly so a person actually understands it. Runs the `how` and `why` skills and weaves what they find into one clear explanation. Use for 'teach me this', 'help me really understand X', 'explain this change or subsystem to me'."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/technical-writing",
+   "name": "technical-writing",
+   "description": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/typescript-best-practices",
+   "name": "typescript-best-practices",
+   "description": "TypeScript best practices. Use when reading or editing any .ts or .tsx file."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/unslop",
+   "name": "unslop",
+   "description": "Cut AI tells from any writing."
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "path": "skills/why",
+   "name": "why",
+   "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/ambition",
+   "name": "ambition",
+   "description": "Make a task far more ambitious, then rewrite the prompt. Use for /ambition."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/create-skill",
+   "name": "create-skill",
+   "description": "Scaffold a new Claude Code skill directory and SKILL.md. Use for /create-skill."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/eval-skill",
+   "name": "eval-skill",
+   "description": "Eval a skill or a change to it with blind runs and cross-family judges, then promote, trim or reject. Use for /eval-skill."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/first-principles",
+   "name": "first-principles",
+   "description": "Solve a stuck or high-stakes problem from checked facts instead of copied answers. Use for /first-principles."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/frontend-rails",
+   "name": "frontend-rails",
+   "description": "Build or polish a frontend page with a ready-made theme, then gate it in a browser. Use for /frontend-rails."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/go-better",
+   "name": "go-better",
+   "description": "Polish the product in this repo for one round: fix the worst friction with parallel subagents, then merge and push. Use for /go-better."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/go-faster",
+   "name": "go-faster",
+   "description": "Make an app or website 10-100x faster on every path users wait on, proven by benchmarks. Use for /go-faster."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/prune-complexity",
+   "name": "prune-complexity",
+   "description": "Cut accidental complexity 3-10x with strict types, exhaustive unions and behavior-preserving refactors. Use for /prune-complexity."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/prune-dead",
+   "name": "prune-dead",
+   "description": "Delete everything with no live path from a real entry point. Use for /prune-dead."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/prune-tests",
+   "name": "prune-tests",
+   "description": "Cut the test suite to the smallest set that kills every mutant it kills today. Use for /prune-tests."
+  },
+  {
+   "repo": "sorrycc/skills",
+   "path": "skills/review-like-cc",
+   "name": "review-like-cc",
+   "description": "Review a diff for bugs the way Claude Code's /code-review does, with REVIEW.md support. Use for /review-like-cc."
+  },
+  {
+   "repo": "vercel-labs/skills",
+   "path": ".automations/pr-labeling/skills/pr-labeling",
+   "name": "pr-labeling",
+   "description": "Classify a skills CLI pull request from its description and patch, while respecting existing labels."
+  },
+  {
+   "repo": "vercel-labs/skills",
+   "path": ".automations/triage/skills/triage",
+   "name": "triage",
+   "description": "Identify focused, evidence-backed skills CLI bug fixes worth quuu's attention."
+  },
+  {
+   "repo": "vercel-labs/skills",
+   "path": ".vc/automations/workflows/pr-labeling/skills/pr-labeling",
+   "name": "pr-labeling",
+   "description": "Classify a skills CLI pull request from its description and patch, while respecting existing labels."
+  },
+  {
+   "repo": "vercel-labs/skills",
+   "path": ".vc/automations/workflows/triage/skills/triage",
+   "name": "triage",
+   "description": "Identify focused, evidence-backed skills CLI bug fixes worth quuu's attention."
+  },
+  {
+   "repo": "vercel-labs/skills",
+   "path": "skills/find-skills",
+   "name": "find-skills",
+   "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability."
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "path": "skills/composition-patterns",
+   "name": "vercel-composition-patterns",
+   "description": "React composition patterns that scale. Use when refactoring components with"
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "path": "skills/deploy-to-vercel",
+   "name": "deploy-to-vercel",
+   "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\"."
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "path": "skills/react-best-practices",
+   "name": "vercel-react-best-practices",
+   "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements."
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "path": "skills/react-native-skills",
+   "name": "vercel-react-native-skills",
+   "description": "React Native and Expo best practices for building performant mobile apps. Use"
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "path": "skills/react-view-transitions",
+   "name": "vercel-react-view-transitions",
+   "description": "Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition pseudo-elements). Use this skill whenever the user wants to add page transitions, animate route changes, create shared element animations, animate enter/exit of components, animate list reorder, implement directional (forward/back) navigation animations, or integrate view transitions in Next.js. Also use when the user mentions view transitions, `startViewTransition`, `ViewTransition`, transition types, or asks about animating between UI states in React without third-party animation libraries."
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "path": "skills/vercel-cli-with-tokens",
+   "name": "vercel-cli-with-tokens",
+   "description": "Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login — e.g. \"deploy to vercel\", \"set up vercel\", \"add environment variables to vercel\"."
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "path": "skills/vercel-optimize",
+   "name": "vercel-optimize",
+   "description": "Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. Collect Vercel metrics, usage, project config, and code scan results first; investigate only metric-backed candidates; produce ranked recommendations grounded in verified files and version-aware Vercel/framework docs. Trigger for Vercel bill reduction, slow or expensive routes, caching opportunities, Function Invocations, Build Minutes, Fast Data Transfer, Core Web Vitals, Bot Management, Fluid compute, or cost breakdown requests."
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "path": "skills/web-design-guidelines",
+   "name": "web-design-guidelines",
+   "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\"."
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "path": "skills/writing-guidelines",
+   "name": "writing-guidelines",
+   "description": "Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check writing style\", \"audit prose\", \"review docs voice and tone\", or \"check this page against the writing handbook\"."
+  },
   {
    "repo": "Moh4696/inkworks-skill",
    "path": "skills/inkworks",
@@ -592,15 +1370,27 @@
   },
   {
    "repo": "cloudflare/security-audit-skill",
-   "path": "skills/security-audit",
+   "path": "bench/audit-variants/lean",
    "name": "security-audit",
-   "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts."
+   "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts."
   },
   {
-   "repo": "taisukey/chat-map",
+   "repo": "cloudflare/security-audit-skill",
+   "path": "skills/security-audit",
+   "name": "security-audit",
+   "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run a full audit only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts."
+  },
+  {
+   "repo": "taisukey/chatmap",
    "path": ".",
-   "name": "chat-map",
+   "name": "chatmap",
    "description": "Draw the user's conversation landscape as one map — every chat thread as a node, branch / handover / recurring-delivery / related edges between them, fused with a historic timeline the user can replay day by day. Use when the user asks for a map, graph or overview of their chats, side chats or threads, or wants the map refreshed after threads are added."
+  },
+  {
+   "repo": "taisukey/chatmap",
+   "path": "skills/chatmap",
+   "name": "chatmap",
+   "description": "Reference for the chatmap data grammar (window.CM_DATA: dates/nodes/edges/events) and template views — draw a landscape of conversation threads as one map of nodes and relation edges, fused with a historic timeline. Use when building or editing a chatmap page or data file, or explaining the grammar to another agent. This skill covers the grammar and rendering only, not any particular user's map operations (refreshing a personal map, notes, or sync jobs)."
   },
   {
    "repo": "heydamir/unslop",
@@ -760,15 +1550,15 @@
   },
   {
    "repo": "mattpocock/skills",
-   "path": "skills/in-progress/chief-of-staff",
-   "name": "chief-of-staff",
-   "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread."
-  },
-  {
-   "repo": "mattpocock/skills",
    "path": "skills/in-progress/claude-handoff",
    "name": "claude-handoff",
    "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately."
+  },
+  {
+   "repo": "mattpocock/skills",
+   "path": "skills/in-progress/ea",
+   "name": "ea",
+   "description": "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context."
   },
   {
    "repo": "mattpocock/skills",
@@ -829,12 +1619,6 @@
    "path": "skills/misc/scaffold-exercises",
    "name": "scaffold-exercises",
    "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section."
-  },
-  {
-   "repo": "mattpocock/skills",
-   "path": "skills/misc/setup-pre-commit",
-   "name": "setup-pre-commit",
-   "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing."
   },
   {
    "repo": "mattpocock/skills",
@@ -972,7 +1756,7 @@
    "repo": "cathrynlavery/diagram-design",
    "path": "skills/diagram-design",
    "name": "diagram-design",
-   "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with .drawio, Mermaid, .excalidraw, and PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding guidance."
+   "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with interactive maps, .drawio/Mermaid/.excalidraw/PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding."
   },
   {
    "repo": "virgiliojr94/book-to-skill",
@@ -1042,6 +1826,12 @@
   },
   {
    "repo": "DietrichGebert/ponytail",
+   "path": ".openclaw/skills/ponytail-task-to-pr",
+   "name": "ponytail-task-to-pr",
+   "description": "A task in, a reviewed GitHub PR out: code, PR, then review rounds that fix every comment until nothing is left. Runs only when called."
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
    "path": ".openclaw/skills/ponytail",
    "name": "ponytail",
    "description": "Lazy senior dev mode for any coding task: the smallest change that fully solves it, and a reply a busy human understands in one read."
@@ -1084,6 +1874,12 @@
   },
   {
    "repo": "DietrichGebert/ponytail",
+   "path": "skills/ponytail-task-to-pr",
+   "name": "ponytail-task-to-pr",
+   "description": ">"
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
    "path": "skills/ponytail",
    "name": "ponytail",
    "description": ">"
@@ -1105,6 +1901,12 @@
    "path": "skills/fea",
    "name": "fea",
    "description": "Checks whether a part, or an assembly of bonded parts, is strong enough under its loads, as a linear static stress study (FEA). Use when the person asks whether a part will hold, break or bend too much, where it is most stressed, how much load it takes, how to make it stronger or lighter, or for FEA, a stress analysis or a strength simulation. Reports peak stress, safety factor against yield and deflection. Static loads only, not vibration, buckling, heat, fatigue or impact."
+  },
+  {
+   "repo": "earthtojake/text-to-cad",
+   "path": "skills/implicits",
+   "name": "implicits",
+   "description": "Designs implicit models - shapes defined by a signed-distance field - and shows them live in the text-to-cad viewer, with sliders for their parameters. Use only when the person explicitly asks for an implicit, signed-distance or SDF model, or to change one they already have. Lattices, gyroids, organic shapes and every other part are the cad skill's unless the person asks for them as implicit models."
   },
   {
    "repo": "earthtojake/text-to-cad",
@@ -1732,6 +2534,12 @@
   },
   {
    "repo": "NousResearch/hermes-agent",
+   "path": "optional-skills/productivity/google-workspace",
+   "name": "google-workspace",
+   "description": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python."
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
    "path": "optional-skills/productivity/here-now",
    "name": "here-now",
    "description": "Publish sites to {slug}.here.now and store files in Drives."
@@ -2125,12 +2933,6 @@
    "path": "skills/productivity/document-to-action-items",
    "name": "document-to-action-items",
    "description": "Extract cited obligations, deadlines, tasks from documents."
-  },
-  {
-   "repo": "NousResearch/hermes-agent",
-   "path": "skills/productivity/google-workspace",
-   "name": "google-workspace",
-   "description": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python."
   },
   {
    "repo": "NousResearch/hermes-agent",

@@ -9,7 +9,7 @@
   <b>English</b> · <a href="README.md">日本語</a>
 </p>
 
-A catalog of **Agent Skills** — repositories that contain a `SKILL.md` — filtered from my GitHub Starred, plus a CLI that installs them into Muse, Hermes and DeepSeek Harness (DSH). From 117 starred repositories, 57 hold skills — 288 skills in total — and are classified here.
+A catalog of **Agent Skills** — repositories that contain a `SKILL.md` — filtered from my GitHub Starred, plus a CLI that installs them into Muse, Hermes and DeepSeek Harness (DSH). From 147 starred repositories, 82 hold skills — 380 skills in total — and are classified here.
 
 ## Categories
 

@@ -12,7 +12,7 @@
 
 GitHub Starred から **Agent Skills（SKILL.md を含むリポジトリ）だけ** を抽出した
 カタログと、それを Muse / Hermes / DeepSeek Harness (DSH) の各エージェントへ
-配布するための CLI。スター 117 件 → SKILL.md 保有 57 リポジトリ / 288 スキルを分類済み。
+配布するための CLI。スター 147 件 → SKILL.md 保有 82 リポジトリ / 380 スキルを分類済み。
 
 ## 分類
 
